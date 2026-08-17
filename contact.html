@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Halvorsen &amp; Voss</title>
+  <meta name="description" content="Contact Halvorsen & Voss about a new matter, a referral, or a visit to the office on Strandkaien." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/halvorsen-voss/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Contact</p>
+        <h1>Write to a partner</h1>
+        <p class="lede">New matters are met by introduction or referral. If you have a matter, describe it briefly — a partner will read your message and reply personally.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row">
+                <dt>Office</dt>
+                <dd>Strandkaien 9<br />5013 Bergen<br />Norway</dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:post@hv-advokater.no">post@hv-advokater.no</a></dd>
+              </div>
+              <div class="row">
+                <dt>Phone</dt>
+                <dd><a href="tel:+4755318900">+47 55 31 89 00</a></dd>
+              </div>
+              <div class="row">
+                <dt>Hours</dt>
+                <dd>Mon–Fri, 08:30–16:30</dd>
+              </div>
+              <div class="row">
+                <dt>Visits</dt>
+                <dd>By appointment, at Strandkaien 9</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Contact form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">Matter type</label>
+              <select id="cf-type">
+                <option value="commercial">Commercial</option>
+                <option value="maritime">Maritime</option>
+                <option value="dispute">Dispute</option>
+                <option value="employment">Employment</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">Describe the matter</label>
+              <textarea id="cf-message" placeholder="A short description is enough — we will ask for more if needed." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Send to a partner</button>
+            <p class="form-note">A partner reads every message. We reply within two working days.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
