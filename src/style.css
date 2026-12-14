@@ -68,10 +68,9 @@ ul { list-style: none; }
 }
 
 .kicker {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--oxblood);
   margin-bottom: 1rem;
 }
@@ -134,7 +133,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 500;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--ink-soft);
   transition: color 0.2s var(--ease);
   position: relative;
@@ -262,9 +260,7 @@ ul { list-style: none; }
 }
 
 .hero h1 em {
-  font-style: italic;
-  color: var(--oxblood);
-}
+  font-style: italic; font-family: var(--serif); }
 
 .hero .lede {
   max-width: 48ch;
@@ -284,9 +280,8 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.95rem 2rem;
-  transition: all 0.2s var(--ease);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-solid {
@@ -330,8 +325,6 @@ ul { list-style: none; }
 /* ── Strip ── */
 
 .strip {
-  border-top: 1px solid var(--rule);
-  border-bottom: 1px solid var(--rule);
   background: var(--surface);
 }
 
@@ -360,7 +353,6 @@ ul { list-style: none; }
 .strip-label {
   font-size: 0.75rem;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   color: var(--ink-mute);
 }
 
@@ -407,7 +399,6 @@ ul { list-style: none; }
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--oxblood);
   border-bottom: 2px solid var(--oxblood);
   padding-bottom: 2px;
@@ -490,10 +481,9 @@ ul { list-style: none; }
 }
 
 .statement-attr {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: rgba(239, 233, 221, 0.75);
 }
 
@@ -534,10 +524,9 @@ ul { list-style: none; }
 }
 
 .matter-area {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--ink-mute);
   white-space: nowrap;
 }
@@ -707,10 +696,9 @@ ul { list-style: none; }
 }
 
 .footer-col h4 {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.16em;
-  text-transform: uppercase;
   color: #8D8678;
   margin-bottom: 1.1rem;
 }
@@ -768,7 +756,7 @@ ul { list-style: none; }
 .rv {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.6s var(--ease), transform 0.6s var(--ease);
+  transition: opacity 300ms var(--ease), transform 300ms var(--ease);
 }
 
 .rv.in { opacity: 1; transform: none; }
@@ -781,7 +769,6 @@ ul { list-style: none; }
 
 .page-hero {
   padding: calc(70px + clamp(3rem, 6vw, 5rem)) 0 clamp(2rem, 4vw, 3rem);
-  border-bottom: 1px solid var(--rule);
 }
 
 .page-hero h1 {
@@ -934,10 +921,9 @@ ul { list-style: none; }
 }
 
 .contact-info dt {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--ink-mute);
 }
 
@@ -957,10 +943,9 @@ ul { list-style: none; }
 
 .contact-form label {
   display: block;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--ink-mute);
   margin-bottom: 0.45rem;
 }
@@ -980,7 +965,7 @@ ul { list-style: none; }
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--oxblood);
 }
 

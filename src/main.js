@@ -94,7 +94,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Halvorsen &amp; Voss Advokatfirma DA · Org. 987 432 110</span>
+      <span class="footer-copy">© 2026 Halvorsen &amp; Voss Advokatfirma DA, Org. 987 432 110</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/halvorsen-voss" target="_blank" rel="noopener noreferrer" aria-label="Halvorsen & Voss on GitHub">
         ${GH_ICON} temidayoxyz/halvorsen-voss
       </a>
