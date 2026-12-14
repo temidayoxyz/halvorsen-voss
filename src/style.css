@@ -4,7 +4,7 @@
   --surface: #F7F3EA;
   --ink: #22201B;
   --ink-soft: #514C42;
-  --ink-mute: #8D8678;
+  --ink-mute: #676157;
   --oxblood: #7A2E2B;
   --oxblood-hover: #652521;
   --rule: #D4CCBB;
@@ -736,7 +736,7 @@ ul { list-style: none; }
 
 .footer-copy {
   font-size: 0.75rem;
-  color: #6E6A60;
+  color: #8C8880;
 }
 
 .gh-link {
@@ -972,3 +972,6 @@ ul { list-style: none; }
 .contact-form textarea { min-height: 130px; resize: vertical; }
 
 .form-note { font-size: 0.78rem; color: var(--ink-mute); }
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder { color: var(--ink-mute); }
